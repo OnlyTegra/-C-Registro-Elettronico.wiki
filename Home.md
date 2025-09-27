@@ -4,6 +4,7 @@
 
 ## TODO
 - Sostituire struct con classi 
+- Aumentare robustibilità del codice
 - Cambiare logica di alcuni metodi / funzioni
 - Aggiunta dei salvataggi
 - Aumentare portabilità su altri os (Linux e MacOs)
